@@ -6,7 +6,7 @@
 
 В настройках коннекторов вашего агента добавьте удалённый MCP-сервер с именем **PromoSave** и указанным выше адресом. Если клиент предлагает выбрать авторизацию, укажите отсутствие авторизации. Откройте новый чат и попросите найти предложения PromoSave для конкретного магазина.
 
-[ГигаАгент](https://promosave.ru/agent-skills#gigaagent) · [Диктатор в Telegram](https://promosave.ru/agent-skills#dictator) · [OpenClaw](https://promosave.ru/agent-skills#openclaw) · [Hermes Agent](https://promosave.ru/agent-skills#hermes) · [Codex](https://promosave.ru/agent-skills#codex) · [Claude](https://promosave.ru/agent-skills#claude) · [Grok](https://promosave.ru/agent-skills#grok)
+[ГигаАгент](https://promosave.ru/agent-skills#gigaagent) · [Grok](https://promosave.ru/agent-skills#grok) · [Claude](https://promosave.ru/agent-skills#claude) · [OpenClaw](https://promosave.ru/agent-skills#openclaw) · [Hermes Agent](https://promosave.ru/agent-skills#hermes) · [Codex](https://promosave.ru/agent-skills#codex) · [Диктатор в Telegram](https://promosave.ru/agent-skills#dictator)
 
 [Как проверить подключение в чате](https://promosave.ru/articles/kak-podklyuchit-promosave-cherez-mcp)
 

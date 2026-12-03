@@ -27,17 +27,17 @@
   <tr>
     <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#alice"><img src="assets/agents/alice.webp" width="132" alt=""><br><strong>Алиса AI</strong></a><br>Проверка по ссылке</td>
     <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#gigaagent"><img src="assets/agents/gigaagent.webp" width="132" alt=""><br><strong>ГигаАгент</strong></a><br>Подключение по MCP</td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#dictator"><img src="assets/agents/dictator.webp" width="132" alt=""><br><strong>Диктатор в Telegram</strong></a><br>Подключение по MCP на Mac</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#grok"><img src="assets/agents/grok.webp" width="132" alt=""><br><strong>Grok</strong></a><br>Подключение по MCP</td>
   </tr>
   <tr>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#claude"><img src="assets/agents/claude.webp" width="132" alt=""><br><strong>Claude</strong></a><br>Подключение по MCP</td>
     <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#openclaw"><img src="assets/agents/openclaw.webp" width="132" alt=""><br><strong>OpenClaw</strong></a><br>MCP в своей установке</td>
     <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#hermes"><img src="assets/agents/hermes.webp" width="132" alt=""><br><strong>Hermes Agent</strong></a><br>MCP в своей установке</td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#spru"><img src="assets/agents/spru.webp" width="132" alt=""><br><strong>Spru в Telegram</strong></a><br>Проверка по ссылке</td>
   </tr>
   <tr>
     <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#codex"><img src="assets/agents/codex.webp" width="132" alt=""><br><strong>Codex</strong></a><br>Подключение по MCP</td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#claude"><img src="assets/agents/claude.webp" width="132" alt=""><br><strong>Claude</strong></a><br>Подключение по MCP</td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#grok"><img src="assets/agents/grok.webp" width="132" alt=""><br><strong>Grok</strong></a><br>Подключение по MCP</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#spru"><img src="assets/agents/spru.webp" width="132" alt=""><br><strong>Spru в Telegram</strong></a><br>Проверка по ссылке</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#dictator"><img src="assets/agents/dictator.webp" width="132" alt=""><br><strong>Диктатор в Telegram</strong></a><br>Подключение по MCP на Mac</td>
   </tr>
 </table>
 
