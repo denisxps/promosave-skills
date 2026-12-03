@@ -8,7 +8,7 @@
     {
       "name": "promosave-skills",
       "source": "./",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Семь скиллов для покупок с ИИ и удалённый каталог PromoSave MCP."
     }
   ]

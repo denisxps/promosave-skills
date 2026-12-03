@@ -1,0 +1,16 @@
+{
+  "id": "promosave-skills",
+  "name": "PromoSave Skills",
+  "description": "Семь скиллов PromoSave для покупок с ИИ и каталог скидок по MCP.",
+  "skills": ["./skills"],
+  "mcpServers": {
+    "promosave": {
+      "transport": "streamable-http",
+      "url": "https://promosave.ru/mcp"
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false
+  }
+}

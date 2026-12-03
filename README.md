@@ -36,13 +36,13 @@
 
 ### OpenClaw в Telegram
 
-Источник пакета для штатного установщика OpenClaw — `git:github.com/denisxps/promosave-skills@v1.1.0`. В установках, где владельцу доступна команда `/plugins`, начать установку можно этим сообщением в Telegram.
+Источник пакета для штатного установщика OpenClaw — `git:github.com/denisxps/promosave-skills@v1.1.1`. В установках, где владельцу доступна команда `/plugins`, начать установку можно этим сообщением в Telegram.
 
 ```text
-/plugins install git:github.com/denisxps/promosave-skills@v1.1.0
+/plugins install git:github.com/denisxps/promosave-skills@v1.1.1
 ```
 
-После установки откройте новый сеанс и попросите найти предложение для выбранного магазина через PromoSave. Чтобы проверить именно короткую команду, сначала назовите магазин или товар, а следующим сообщением отправьте «Найди». [Пакеты OpenClaw](https://docs.openclaw.ai/plugins/bundles) · [Команда `/plugins`](https://docs.openclaw.ai/tools/slash-commands#plugins-plugin-management)
+OpenClaw загружает скиллы и MCP из [своего манифеста](openclaw.plugin.json). После установки откройте новый сеанс и попросите найти предложение для выбранного магазина через PromoSave. Чтобы проверить именно короткую команду, сначала назовите магазин или товар, а следующим сообщением отправьте «Найди». [Команда `/plugins`](https://docs.openclaw.ai/tools/slash-commands#plugins-plugin-management)
 
 ## Как подключить PromoSave
 

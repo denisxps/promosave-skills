@@ -1,0 +1,22 @@
+{
+  "name": "promosave-skills",
+  "version": "1.1.1",
+  "private": true,
+  "description": "PromoSave Agent Plugins package with seven skills and a remote MCP server.",
+  "files": [
+    ".agents/plugins/marketplace.json",
+    ".claude-plugin/marketplace.json",
+    ".mcp.json",
+    "assets/",
+    "mcp/",
+    "mcp.json",
+    "openclaw.mjs",
+    "openclaw.plugin.json",
+    "plugin.json",
+    "server.json",
+    "skills/"
+  ],
+  "openclaw": {
+    "extensions": ["./openclaw.mjs"]
+  }
+}
