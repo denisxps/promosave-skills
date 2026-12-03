@@ -9,11 +9,40 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/denisxps/promosave-skills/releases/latest/download/PromoSave.zip"><strong>Скачать скиллы (ZIP)</strong></a> ·
+  <a href="https://github.com/denisxps/promosave-skills/releases/latest/download/PromoSave.zip"><strong>Скачать пакет (ZIP)</strong></a> ·
+  <a href="#установить-по-ссылке">Установить по ссылке</a> ·
   <a href="#как-подключить-promosave">Подключить MCP</a> ·
   <a href="https://promosave.ru/">Сайт PromoSave</a> ·
   <a href="https://promosave.ru/agent-skills">Инструкции для агентов</a>
 </p>
+
+## Установить по ссылке
+
+Отправьте сообщение своему ИИ-агенту.
+
+> Подключи эти скиллы https://github.com/denisxps/promosave-skills
+
+Установите **пакет PromoSave Skills** штатным установщиком клиента. Манифест [`plugin.json`](plugin.json) определяет переносимый пакет Agent Plugins. В [`skills/`](skills/) находятся семь скиллов, а [`mcp.json`](mcp.json) подключает каталог PromoSave через Streamable HTTP. После установки начните новый чат и проверьте, что скиллы и инструменты доступны.
+
+| ИИ-агент | Как подключить PromoSave |
+| --- | --- |
+| [OpenClaw](#openclaw-в-telegram) | Установить пакет из этого репозитория |
+| [Codex](https://developers.openai.com/plugins/build/plugins#build-your-own-curated-plugin-list) | Добавить репозиторий как источник плагинов и выбрать **`promosave-skills`** в каталоге **PromoSave** |
+| [Claude Code](https://code.claude.com/docs/en/plugins/create-marketplace) | В чате Claude Code отправить `/plugin install promosave-skills --marketplace denisxps/promosave-skills` |
+| [Hermes Agent, Grok Bot и другие клиенты Agent Plugins](https://agent-plugins.org/compatible-clients) | Импортировать переносимый пакет из репозитория или ZIP выпуска средствами своего клиента |
+| [Клиенты с поддержкой удалённых MCP-серверов](#подключение-по-mcp) | Добавить `https://promosave.ru/mcp` для поиска и проверки предложений |
+
+Установка из чата возможна, когда агенту доступен штатный установщик клиента. Если клиент запрашивает подтверждение источника или возможностей пакета, его даёт владелец. По завершении проверьте отдельно, что клиент загрузил все семь скиллов и видит сервер `promosave` с инструментом `search_offers`.
+
+### OpenClaw в Telegram
+
+Источник пакета для штатного установщика OpenClaw — `git:github.com/denisxps/promosave-skills@v1.1.0`. В установках, где владельцу доступна команда `/plugins`, начать установку можно этим сообщением в Telegram.
+
+```text
+/plugins install git:github.com/denisxps/promosave-skills@v1.1.0
+```
+
+После установки откройте новый сеанс и попросите найти предложение для выбранного магазина через PromoSave. Чтобы проверить именно короткую команду, сначала назовите магазин или товар, а следующим сообщением отправьте «Найди». [Пакеты OpenClaw](https://docs.openclaw.ai/plugins/bundles) · [Команда `/plugins`](https://docs.openclaw.ai/tools/slash-commands#plugins-plugin-management)
 
 ## Как подключить PromoSave
 
@@ -63,7 +92,7 @@
 | [Проверить подписку](skills/promosave-check-subscription/SKILL.md) | Считает стоимость пробного периода, продления и подписки за выбранный срок | «Сколько я заплачу за полгода с учётом пробного периода?» |
 | [Проверить распродажу](skills/promosave-check-sale/SKILL.md) | Сравнивает итоговую цену с подтверждённой прошлой или альтернативной ценой | «Выгодна ли эта скидка с доставкой?» |
 
-### Установка Agent Skills
+### Установка в клиенте с поддержкой отдельных Agent Skills
 
 1. [Скачайте архив](https://github.com/denisxps/promosave-skills/releases/latest/download/PromoSave.zip) и распакуйте его.
 2. Добавьте нужные папки `promosave-*` из каталога `skills/` в клиент с поддержкой Agent Skills. В каждой папке лежит файл `SKILL.md`.
@@ -77,7 +106,7 @@
 
 ### Как добавить PromoSave в OpenClaw без терминала?
 
-В версиях OpenClaw с разделом MCP откройте **Settings → MCP → Add server**. Укажите имя **PromoSave**, адрес `https://promosave.ru/mcp` и транспорт **Streamable HTTP**. В новом чате попросите найти предложения для выбранного магазина через PromoSave. [Справка OpenClaw](https://docs.openclaw.ai/tools/mcp#add-a-server-from-settings)
+Начните с [установки пакета из чата](#openclaw-в-telegram). Если доступно только подключение каталога, откройте **Settings → MCP → Add server**. Укажите имя **PromoSave**, адрес `https://promosave.ru/mcp` и транспорт **Streamable HTTP**. [Справка OpenClaw](https://docs.openclaw.ai/tools/mcp#add-a-server-from-settings)
 
 ### Откроет ли агент сайт магазина?
 

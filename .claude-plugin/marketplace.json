@@ -1,0 +1,15 @@
+{
+  "name": "promosave",
+  "description": "Семь скиллов PromoSave для покупок с ИИ и каталог скидок по MCP.",
+  "owner": {
+    "name": "PromoSave"
+  },
+  "plugins": [
+    {
+      "name": "promosave-skills",
+      "source": "./",
+      "version": "1.1.0",
+      "description": "Семь скиллов для покупок с ИИ и удалённый каталог PromoSave MCP."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "promosave-skills",
+  "version": "1.1.0",
+  "description": "Семь скиллов PromoSave для покупок с ИИ и удалённый MCP-сервер с действующими скидками и промокодами.",
+  "author": {
+    "name": "PromoSave",
+    "url": "https://promosave.ru/"
+  },
+  "homepage": "https://promosave.ru/agent-skills",
+  "repository": "https://github.com/denisxps/promosave-skills",
+  "keywords": ["shopping", "promo-codes", "discounts", "mcp"]
+}
