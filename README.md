@@ -19,22 +19,31 @@
 
 **Agent Skills** дают готовые сценарии для покупок. **PromoSave MCP** подключает агента к публичному каталогу, где он может найти действующую акцию, проверить известный промокод или прочитать условия нескольких предложений.
 
-### ИИ-агенты для пользователей в России
+### ИИ-агенты для поиска скидок и промокодов
 
-Для быстрой проверки отправьте ссылку с карточки в [каталоге PromoSave](https://promosave.ru/stores) в Алису AI. Если вы пользуетесь ГигаАгентом, OpenClaw или Hermes Agent, подключите каталог по MCP.
+Скопируйте ссылку с карточки в [каталоге PromoSave](https://promosave.ru/stores), чтобы проверить скидку в Алисе AI или Spru. Нажмите на название своего агента, чтобы открыть его инструкцию.
 
 <table>
   <tr>
-    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#alice"><img src="assets/agents/alice.webp" width="132" alt=""><br><strong>Алиса AI</strong></a><br>Проверка по ссылке</td>
-    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#gigaagent"><img src="assets/agents/gigaagent.webp" width="132" alt=""><br><strong>ГигаАгент</strong></a><br>Подключение по MCP</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#alice"><img src="assets/agents/alice.webp" width="132" alt=""><br><strong>Алиса AI</strong></a><br>Проверка по ссылке</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#gigaagent"><img src="assets/agents/gigaagent.webp" width="132" alt=""><br><strong>ГигаАгент</strong></a><br>Подключение по MCP</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#dictator"><img src="assets/agents/dictator.webp" width="132" alt=""><br><strong>Диктатор в Telegram</strong></a><br>Подключение по MCP на Mac</td>
   </tr>
   <tr>
-    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#openclaw"><img src="assets/agents/openclaw.webp" width="132" alt=""><br><strong>OpenClaw</strong></a><br>MCP в своей установке</td>
-    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#hermes"><img src="assets/agents/hermes.webp" width="132" alt=""><br><strong>Hermes Agent</strong></a><br>MCP в своей установке</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#openclaw"><img src="assets/agents/openclaw.webp" width="132" alt=""><br><strong>OpenClaw</strong></a><br>MCP в своей установке</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#hermes"><img src="assets/agents/hermes.webp" width="132" alt=""><br><strong>Hermes Agent</strong></a><br>MCP в своей установке</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#spru"><img src="assets/agents/spru.webp" width="132" alt=""><br><strong>Spru в Telegram</strong></a><br>Проверка по ссылке</td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#codex"><img src="assets/agents/codex.webp" width="132" alt=""><br><strong>Codex</strong></a><br>Подключение по MCP</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#claude"><img src="assets/agents/claude.webp" width="132" alt=""><br><strong>Claude</strong></a><br>Подключение по MCP</td>
+    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#grok"><img src="assets/agents/grok.webp" width="132" alt=""><br><strong>Grok</strong></a><br>Подключение по MCP</td>
   </tr>
 </table>
 
 В OpenClaw и Hermes Agent можно использовать локальную модель. [Документация OpenClaw](https://docs.openclaw.ai/gateway/local-models) · [Документация Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/local-models)
+
+Диктатор работает с чатом **AI Assistant** в Telegram для macOS. [Документация Диктатора](https://macos.telegram.org/dictator/) · [Открыть Spru](https://t.me/spru)
 
 ### Подключение по MCP
 
