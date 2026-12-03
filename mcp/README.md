@@ -6,13 +6,11 @@
 
 В настройках коннекторов вашего агента добавьте удалённый MCP-сервер с именем **PromoSave** и указанным выше адресом. Если клиент предлагает выбрать авторизацию, укажите отсутствие авторизации. Откройте новый чат и попросите найти предложения PromoSave для конкретного магазина.
 
-[Инструкции с шагами для каждого агента](https://promosave.ru/agent-skills#mcp) · [Как проверить подключение в чате](https://promosave.ru/articles/kak-podklyuchit-promosave-cherez-mcp)
+[ГигаАгент](https://promosave.ru/agent-skills#gigaagent) · [OpenClaw](https://promosave.ru/agent-skills#openclaw) · [Hermes Agent](https://promosave.ru/agent-skills#hermes) · [Как проверить подключение в чате](https://promosave.ru/articles/kak-podklyuchit-promosave-cherez-mcp)
 
-## Готовые настройки
+## Формат подключения
 
-- [`.mcp.json`](../.mcp.json) содержит проектную конфигурацию удалённого сервера для Claude Code. Если в вашем проекте уже есть MCP-серверы, добавьте только запись `promosave`.
-- [`codex.toml`](codex.toml) содержит запись для файла конфигурации Codex. Подключить сервер также можно в настольном интерфейсе через **Settings → MCP servers → Add server**.
-- [`server.json`](../server.json) описывает удалённый сервер в формате MCP Registry. URL в файле ведёт к рабочему каталогу PromoSave.
+[`server.json`](../server.json) описывает удалённый сервер в формате MCP Registry. URL в файле ведёт к рабочему каталогу PromoSave.
 
 ## Инструменты
 

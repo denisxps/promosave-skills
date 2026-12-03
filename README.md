@@ -19,42 +19,28 @@
 
 **Agent Skills** дают готовые сценарии для покупок. **PromoSave MCP** подключает агента к публичному каталогу, где он может найти действующую акцию, проверить известный промокод или прочитать условия нескольких предложений.
 
+### ИИ-агенты для пользователей в России
+
+Для быстрой проверки отправьте ссылку с карточки в [каталоге PromoSave](https://promosave.ru/stores) в Алису AI. Если вы пользуетесь ГигаАгентом, OpenClaw или Hermes Agent, подключите каталог по MCP.
+
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#alice"><img src="assets/agents/alice.webp" width="132" alt=""><br><strong>Алиса AI</strong></a><br>Проверка по ссылке</td>
+    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#gigaagent"><img src="assets/agents/gigaagent.webp" width="132" alt=""><br><strong>ГигаАгент</strong></a><br>Подключение по MCP</td>
+  </tr>
+  <tr>
+    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#openclaw"><img src="assets/agents/openclaw.webp" width="132" alt=""><br><strong>OpenClaw</strong></a><br>MCP в своей установке</td>
+    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#hermes"><img src="assets/agents/hermes.webp" width="132" alt=""><br><strong>Hermes Agent</strong></a><br>MCP в своей установке</td>
+  </tr>
+</table>
+
+В OpenClaw и Hermes Agent можно использовать локальную модель. [Документация OpenClaw](https://docs.openclaw.ai/gateway/local-models) · [Документация Hermes Agent](https://hermes-agent.nousresearch.com/docs/user-guide/local-models)
+
 ### Подключение по MCP
 
 Добавьте сервер **PromoSave** в настройках агента. Адрес — `https://promosave.ru/mcp`, транспорт — **Streamable HTTP**. Доступ к каталогу открыт без ключа и аккаунта PromoSave.
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#grok"><img src="assets/agents/grok.webp" width="132" alt=""><br><strong>Grok</strong></a></td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#gemini"><img src="assets/agents/gemini.webp" width="132" alt=""><br><strong>Google Gemini</strong></a></td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#claude"><img src="assets/agents/claude.webp" width="132" alt=""><br><strong>Claude</strong></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#gigaagent"><img src="assets/agents/gigaagent.webp" width="132" alt=""><br><strong>ГигаАгент</strong></a></td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#dictator"><img src="assets/agents/dictator.webp" width="132" alt=""><br><strong>Telegram Dictator</strong></a></td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#codex"><img src="assets/agents/codex.webp" width="132" alt=""><br><strong>Codex</strong></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#chatgpt"><img src="assets/agents/chatgpt.webp" width="132" alt=""><br><strong>ChatGPT</strong></a></td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#hermes"><img src="assets/agents/hermes.webp" width="132" alt=""><br><strong>Hermes Agent</strong></a></td>
-    <td align="center" width="33%"><a href="https://promosave.ru/agent-skills#openclaw"><img src="assets/agents/openclaw.webp" width="132" alt=""><br><strong>OpenClaw</strong></a></td>
-  </tr>
-</table>
-
-У Gemini добавление своих приложений доступно в английском интерфейсе личных аккаунтов пользователей 18+ в США. Для ChatGPT инструкция относится к веб-версии Business и Enterprise/Edu при наличии прав в рабочем пространстве. [Справка Gemini](https://support.google.com/gemini/answer/17209137?hl=en) · [Справка ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt)
-
-[Инструменты и готовые конфигурации MCP](mcp/README.md) · [Пример проверки подключения в чате](https://promosave.ru/articles/kak-podklyuchit-promosave-cherez-mcp)
-
-### Проверка скидки по ссылке
-
-Скопируйте ссылку с карточки в [каталоге PromoSave](https://promosave.ru/stores) и отправьте в Алису AI или Spru. Попросите проверить срок акции, ограничения и минимальную сумму заказа.
-
-<table>
-  <tr>
-    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#alice"><img src="assets/agents/alice.webp" width="132" alt=""><br><strong>Алиса AI</strong></a></td>
-    <td align="center" width="50%"><a href="https://promosave.ru/agent-skills#spru"><img src="assets/agents/spru.webp" width="132" alt=""><br><strong>Spru в Telegram</strong></a></td>
-  </tr>
-</table>
+[Инструменты MCP](mcp/README.md) · [Пример проверки подключения в чате](https://promosave.ru/articles/kak-podklyuchit-promosave-cherez-mcp)
 
 ## Семь скиллов для покупок
 
