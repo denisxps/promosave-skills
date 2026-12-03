@@ -1,6 +1,6 @@
 {
   "name": "promosave-skills",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "private": true,
   "description": "PromoSave Agent Plugins package with seven skills and a remote MCP server.",
   "files": [
