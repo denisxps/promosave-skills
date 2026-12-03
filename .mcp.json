@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "promosave": {
+      "type": "http",
+      "url": "https://promosave.ru/mcp"
+    }
+  }
+}

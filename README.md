@@ -2,19 +2,19 @@
 
 Семь скиллов для покупок с ИИ. Найдите действующую скидку, проверьте промокод, сравните цены с доставкой или соберите список покупок на заданный бюджет. Скиллы работают с публичным каталогом [PromoSave](https://promosave.ru/stores).
 
-[Скачать PromoSave.zip](https://github.com/denisxps/promosave-skills/releases/latest/download/PromoSave.zip) · [Инструкции для ИИ-агентов](https://promosave.ru/agent-skills)
+[Сайт PromoSave](https://promosave.ru/) · [Инструкции для ИИ-агентов](https://promosave.ru/agent-skills) · [Скачать PromoSave.zip](https://github.com/denisxps/promosave-skills/releases/latest/download/PromoSave.zip)
 
 ## Что попробовать
 
-| Скилл | Пример запроса |
-| --- | --- |
-| [Найти скидку](skills/promosave-find-offers/SKILL.md) | «В магазине Tefal меня интересует посуда Ingenio. Найди» |
-| [Проверить промокод](skills/promosave-verify-code/SKILL.md) | «Проверь код из карточки для моей покупки» |
-| [Сравнить выгоду](skills/promosave-compare-savings/SKILL.md) | «Из этих предложений сравни лучший вариант с учётом доставки» |
-| [Собрать список покупок](skills/promosave-plan-shopping/SKILL.md) | «Собери покупки на неделю до 5 000 ₽» |
-| [Сравнить цену за единицу](skills/promosave-unit-price/SKILL.md) | «Где дешевле 100 г, если 400 г стоят 320 ₽, а 700 г — 490 ₽?» |
-| [Проверить подписку](skills/promosave-check-subscription/SKILL.md) | «Сколько я заплачу за полгода с учётом пробного периода?» |
-| [Проверить распродажу](skills/promosave-check-sale/SKILL.md) | «Выгодна ли эта скидка с доставкой?» |
+| Скилл | Что делает | Пример запроса |
+| --- | --- | --- |
+| [Найти скидку](skills/promosave-find-offers/SKILL.md) | Ищет действующие акции, показывает условия и открывает выбранное предложение | «В Tefal меня интересует посуда Ingenio. Найди» |
+| [Проверить промокод](skills/promosave-verify-code/SKILL.md) | Сверяет код, срок, минимальную сумму и ограничения. Открывает подходящую подтверждённую акцию | «Проверь код для моей покупки» |
+| [Сравнить выгоду](skills/promosave-compare-savings/SKILL.md) | Сравнивает итог корзины с учётом известной доставки и открывает наиболее выгодное подтверждённое предложение | «Сравни лучший» |
+| [Собрать список покупок](skills/promosave-plan-shopping/SKILL.md) | Планирует позиции и количество, считает бюджет и предлагает замены | «Собери покупки на неделю до 5 000 ₽» |
+| [Сравнить цену за единицу](skills/promosave-unit-price/SKILL.md) | Приводит разные упаковки к цене за 100 г, литр или штуку | «Где дешевле 100 г, если 400 г стоят 320 ₽, а 700 г — 490 ₽?» |
+| [Проверить подписку](skills/promosave-check-subscription/SKILL.md) | Считает пробный период, стоимость продления и расходы за выбранный срок | «Сколько я заплачу за полгода с учётом пробного периода?» |
+| [Проверить распродажу](skills/promosave-check-sale/SKILL.md) | Сопоставляет цену с подтверждённой прошлой или альтернативной ценой и учитывает известную доставку | «Выгодна ли эта скидка с доставкой?» |
 
 ## Установить скиллы
 
@@ -26,7 +26,7 @@
 
 В клиенте с поддержкой удалённых MCP-серверов добавьте `https://promosave.ru/mcp` с именем **PromoSave** и транспортом **Streamable HTTP**. Доступ к каталогу открыт без ключа и аккаунта PromoSave. MCP даёт агенту поиск предложений и чтение условий. Для команд и сценариев покупок установите скиллы из архива.
 
-[Как подключить PromoSave в Grok, Gemini, Claude, ГигаАгенте, Telegram Dictator и других клиентах](https://promosave.ru/agent-skills#mcp) · [Статья о подключении MCP](https://promosave.ru/articles/kak-podklyuchit-promosave-cherez-mcp)
+[Инструменты и готовые настройки MCP](mcp/README.md) · [Подключение в Grok, Gemini, Claude, ГигаАгенте, Telegram Dictator и других клиентах](https://promosave.ru/agent-skills#mcp)
 
 ## Как открывается предложение
 
